@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">ZipitDelivery</string>
+    <string name="brand_tagline">Precision Last-Mile Logistics</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_shipments">Shipments</string>
+    <string name="nav_history">History</string>
+    <string name="nav_profile">Profile</string>
+    <string name="login_title">Driver Dispatch Sign In</string>
+    <string name="login_subtitle">Enter your courier credentials to access today\'s route manifest.</string>
+    <string name="login_cta">Sign In to Dispatch</string>
+    <string name="login_demo_fill">Use Demo Driver</string>
+    <string name="dashboard_title">Today\'s Route</string>
+    <string name="shipments_title">Assigned Shipments</string>
+    <string name="details_title">Shipment Details</string>
+    <string name="history_title">Delivery History</string>
+    <string name="profile_title">Courier Profile</string>
+    <string name="action_back">Navigate back</string>
+    <string name="action_copy_tracking">Copy tracking number</string>
+    <string name="action_sign_out">Sign Out</string>
+</resources>

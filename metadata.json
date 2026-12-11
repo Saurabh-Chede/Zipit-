@@ -1,0 +1,6 @@
+{
+  "name": "ZipitDelivery",
+  "description": "Premium native Android logistics delivery application for drivers to manage assigned shipments, inspect package details, and review delivery history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
